@@ -1,0 +1,43 @@
+<!--
+  Jolly Launcher — logo própria.
+  "J" estilizado em verde-limão (#A3E635) com um sorriso laranja (#FB923C)
+  por baixo. Jolly = alegre. Fundo escuro arredondado (#0D1117).
+  Criada do zero para o Jolly Launcher v1.0.0 — não é a marca do Hydra.
+-->
+<svg
+  width="120"
+  height="120"
+  viewBox="0 0 120 120"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-label="Jolly Launcher"
+>
+  <rect
+    x="2"
+    y="2"
+    width="116"
+    height="116"
+    rx="26"
+    fill="#0D1117"
+    stroke="#A3E635"
+    stroke-opacity="0.35"
+    stroke-width="2"
+  />
+  <!-- J estilizado -->
+  <path
+    d="M 80 24 V 68 A 28 28 0 0 1 24 68"
+    stroke="#A3E635"
+    stroke-width="13"
+    stroke-linecap="round"
+    fill="none"
+  />
+  <!-- Sorriso -->
+  <path
+    d="M 38 92 Q 60 106 82 92"
+    stroke="#FB923C"
+    stroke-width="8"
+    stroke-linecap="round"
+    fill="none"
+  />
+</svg>

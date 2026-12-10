@@ -1,16 +1,82 @@
-# Jolly Launcher
+<p align="center">
+  <img src="./src/renderer/src/assets/jolly-logo.svg" alt="Jolly Launcher — J verde com sorriso" width="160" />
+</p>
 
-> **Launcher de jogos para Windows, com interface própria, segurança reforçada e cliente VPN WireGuard + OpenVPN embutido.**
->
-> Fork do [Hydra Launcher](https://github.com/hydralauncher/hydra) v4.4.3 (licença MIT). Versão atual: **v1.2.0** — a "Mega Atualização".
->
-> Repositório: **https://github.com/davimikeben/jolly-launcher** — os instaladores (`.exe`) são sempre publicados nas **Releases** deste repositório.
+<h1 align="center">Jolly Launcher</h1>
 
-![Jolly Launcher](./src/renderer/src/assets/jolly-logo.svg)
+<p align="center">
+  <strong>Launcher de jogos para Windows, com interface própria, segurança reforçada e cliente VPN WireGuard + OpenVPN embutido.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/davimikeben/jolly-launcher/releases"><img src="https://img.shields.io/badge/version-1.2.0-A3E635?style=flat-square" alt="Versão 1.2.0" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-FB923C?style=flat-square" alt="Licença MIT" /></a>
+  <a href="https://github.com/davimikeben/jolly-launcher/releases"><img src="https://img.shields.io/badge/platform-Windows-0078D6?style=flat-square&logo=windows" alt="Windows" /></a>
+  <img src="https://img.shields.io/badge/Electron-41-47848F?style=flat-square&logo=electron" alt="Electron 41" />
+  <a href="https://github.com/hydralauncher/hydra"><img src="https://img.shields.io/badge/fork-Hydra%20v4.4.3-0D1117?style=flat-square" alt="Fork do Hydra v4.4.3" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/davimikeben/jolly-launcher/releases"><strong>⬇️ Baixar o instalador (v1.2.0)</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#-como-instalar-no-windows">Como instalar</a>
+  &nbsp;·&nbsp;
+  <a href="./docs/vpn/VPN-GUIDE.md">Guia da VPN</a>
+  &nbsp;·&nbsp;
+  <a href="#-limites-honestos--leia-antes-de-instalar">Limites honestos</a>
+</p>
+
+<p align="center">
+  Fork do <a href="https://github.com/hydralauncher/hydra">Hydra Launcher</a> v4.4.3 (licença MIT) · Versão atual: <strong>v1.2.0</strong> — a "Mega Atualização" · Os instaladores (<code>.exe</code>) são sempre publicados nas <strong><a href="https://github.com/davimikeben/jolly-launcher/releases">Releases</a></strong> deste repositório.
+</p>
+
+<p align="center">
+  <img src="./src/renderer/src/assets/jolly-hero.svg" alt="Banner Jolly — fundo escuro com brilhos verde-limão e laranja" width="100%" />
+</p>
 
 ---
 
-## O que é o Jolly Launcher?
+## 📸 Veja o Jolly
+
+<p align="center">
+  <img src="./docs/images/screenshot-home-v1.2.0.png" alt="Jolly Launcher v1.2.0 — Home com catálogo carregado, Phantom Blade Zero em destaque e seção Hot now" width="100%" />
+</p>
+
+> **Home da v1.2.0** — catálogo carregado da API real do Hydra (Phantom Blade Zero em destaque, Hot now com RDR2, Elden Ring e Cyberpunk 2077), versão **v1.2.0** na barra da janela, na sidebar e no hero. Print tirado na VM de testes: a imagem do hero e as capas aparecem pretas aí porque o proxy da VM intercepta o TLS — no PC, com internet normal, elas carregam.
+
+## ✨ Destaques
+
+| | Recurso | O que faz |
+|---|---|---|
+| 🎮 | **Catálogo + biblioteca unificada** | Descubra jogos no catálogo e organize Steam, Epic, GOG e executáveis próprios num só lugar |
+| ⬇️ | **Downloads espertos** | Torrent, hoster e debrid com fila, prioridade, pausa/retomada, limite de velocidade e agendamento |
+| 🔗 | **Download manual** | Cole um magnet ou link e baixe sem conta Hydra nem catálogo |
+| 🛡️ | **Cliente VPN embutido** | WireGuard + OpenVPN, kill-switch, proteção de DNS e guarda de torrent |
+| 🔒 | **Segurança melhor** | Tokens cifrados (DPAPI), SHA-256 antes de extrair, confirmação de instalador, telemetria off |
+| 🎨 | **Interface própria Jolly** | Temas (Ocean, Forest, Midnight, Sunset), modo claro, glassmorphism e Big Picture |
+| 🧩 | **Mods, saves e emuladores** | Gerenciador de mods, backups locais de saves e atalhos para DuckStation, PCSX2, RPCS3 e mais |
+
+## 📑 Sumário
+
+- [🎮 O que é o Jolly Launcher?](#-o-que-é-o-jolly-launcher)
+- [👥 Para quem é?](#-para-quem-é)
+- [🌱 Origem: fork do Hydra Launcher v4.4.3 (MIT)](#-origem-fork-do-hydra-launcher-v443-mit)
+- [✨ Funcionalidades](#-funcionalidades)
+- [🔎 Catálogo e API do Hydra](#-catálogo-e-api-do-hydra)
+- [🔒 Segurança — resumo](#-segurança--resumo)
+- [💾 Como instalar no Windows](#-como-instalar-no-windows)
+- [🕹️ Como usar](#-como-usar)
+- [🏗️ Arquitetura](#-arquitetura)
+- [🛠️ Desenvolvimento](#-desenvolvimento)
+- [✅ Status da validação](#-status-da-validação)
+- [⚠️ Limites honestos — leia antes de instalar](#-limites-honestos--leia-antes-de-instalar)
+- [🗺️ Roadmap](#-roadmap)
+- [📄 Licença e créditos](#-licença-e-créditos)
+- [📚 Documentos relacionados](#-documentos-relacionados)
+
+---
+
+## 🎮 O que é o Jolly Launcher?
 
 O Jolly Launcher é um aplicativo de desktop para Windows que organiza os seus jogos em um só lugar: ele mostra um catálogo de jogos, baixa, extrai, instala e lança jogos, rastreia tempo de jogo e conquistas, e guarda a sua biblioteca — incluindo jogos da Steam, da Epic Games e do GOG Galaxy importados, além de jogos instalados por você.
 
@@ -20,7 +86,7 @@ Ele faz o que o Hydra faz, mas com três diferenças principais:
 2. **Segurança melhor** — tokens de login cifrados pelo Windows (DPAPI, via `safeStorage`), verificação SHA-256 do download antes de extrair, confirmação antes de rodar qualquer instalador de terceiros, checagem de assinatura digital do instalador e telemetria desligada por padrão.
 3. **Cliente VPN embutido (WireGuard + OpenVPN, no Windows)** — importe um arquivo `.conf` (WireGuard) ou `.ovpn` (OpenVPN) do seu provedor e conecte dentro do próprio launcher, com kill-switch no Firewall do Windows, proteção contra vazamento de DNS e guarda de torrent (o torrent só começa com a VPN ligada e pausa se ela cair).
 
-## Para quem é?
+## 👥 Para quem é?
 
 - Para quem quer **uma biblioteca de jogos unificada**: catálogo para descobrir jogos, biblioteca com os jogos já instalados (Steam, Epic, GOG e executáveis próprios), tempo de jogo e conquistas.
 - Para quem baixa jogos por **torrent, hoster ou debrid** e quer fila com prioridade, pausa/retomada de verdade, limite de velocidade, agendamento e download seletivo de arquivos.
@@ -31,7 +97,7 @@ O Jolly **não** é uma loja de jogos e **não** vende jogos. Ele não inclui ne
 
 ---
 
-## Origem: fork do Hydra Launcher v4.4.3 (MIT)
+## 🌱 Origem: fork do Hydra Launcher v4.4.3 (MIT)
 
 O Jolly Launcher nasceu como um fork do **Hydra Launcher v4.4.3** (publicado em 2026-12-02, repositório oficial `hydralauncher/hydra`, licença MIT). A análise completa do Hydra original está em `~/workspace/reverse/hydra-launcher/ANALYSIS.md` (fora deste repositório).
 
@@ -58,7 +124,7 @@ O que restou dizendo "Hydra" na interface em pt-BR é **intencional**: "Hydra Cl
 
 ---
 
-## Funcionalidades
+## ✨ Funcionalidades
 
 ### v1.2.0 — "Mega Atualização" (2026-12-09)
 
@@ -146,7 +212,7 @@ A maior atualização até aqui. Detalhes em [`CHANGELOG.md`](./CHANGELOG.md) e 
 
 ---
 
-## Catálogo e API do Hydra
+## 🔎 Catálogo e API do Hydra
 
 ### A API nunca esteve bloqueada
 
@@ -176,7 +242,7 @@ O `.env` e o `.env.example` foram corrigidos na v1.2.0 com essas URLs. **Atenç�
 
 ---
 
-## Segurança — resumo
+## 🔒 Segurança — resumo
 
 O documento completo é [`SECURITY.md`](./SECURITY.md). Em linguagem simples:
 
@@ -198,7 +264,7 @@ O documento completo é [`SECURITY.md`](./SECURITY.md). Em linguagem simples:
 
 ---
 
-## Como instalar no Windows
+## 💾 Como instalar no Windows
 
 ### Pelo instalador (recomendado)
 
@@ -252,7 +318,7 @@ Ou baixe o instalador oficial em https://www.wireguard.com/install/.
 
 ---
 
-## Como usar
+## 🕹️ Como usar
 
 - **Home:** destaques do catálogo, seções Continuando / Hot now / Top da semana / Games to beat / Surprise me / Jogos grátis da Epic / Recentes, busca com sugestões e filtros por loja e gênero.
 - **Catalogue:** descubra jogos, filtre por loja (Steam/Epic) e gênero, abra a ficha do jogo para ver descrição, requisitos, conquistas e fontes de download.
@@ -264,7 +330,7 @@ Ou baixe o instalador oficial em https://www.wireguard.com/install/.
 
 ---
 
-## Arquitetura
+## 🏗️ Arquitetura
 
 Ver [`ARCHITECTURE.md`](./ARCHITECTURE.md) — stack, diagrama, módulos novos e onde ficam os dados.
 
@@ -281,7 +347,7 @@ Ver [`ARCHITECTURE.md`](./ARCHITECTURE.md) — stack, diagrama, módulos novos e
 
 Fluxo de download: origem (API ou magnet/link manual) → guarda de VPN → download (libtorrent porta 5881 / HTTP / hoster / debrid) → **verificação SHA-256** antes de extrair → extração → detecção de executável/instalador → **confirmação do instalador** antes de rodar `setup.exe` → jogo na biblioteca, com playtime e achievements.
 
-## Desenvolvimento
+## 🛠️ Desenvolvimento
 
 ```bash
 yarn install     # postinstall compila o addon Rust + prepara o Legendary
@@ -292,14 +358,15 @@ yarn build       # typecheck + electron-vite build
 yarn build:win   # build Windows (NSIS + portable)
 ```
 
-## Status da validação
+## ✅ Status da validação
 
 ### v1.2.0 — Mega Atualização
 
 - **Testes: 371 rodados, 371 passando, 0 falhando** (frente 4, [`TESTES-v1.2.md`](./TESTES-v1.2.md)): 253/253 em VPN e downloads e 118/118 de integração. A frente 3 rodou ainda 116 testes nos seus módulos (download manual 22, biblioteca 19, fallback 17, VPN 12, notificações/atalhos/Big Picture 46), com sobreposição parcial com os 118 de integração. A área B (catálogo/busca/biblioteca/temas) ficou bloqueada sem rodar nada — precisa de aprovação nomeando o passo.
-- **Build final verificado:** `electron-vite build` exit 0 (1m 27s), com a URL real da API embutida (`hydra-api-us-east-1.losbroxas.org` presente em `out/main/index.js`; `api.jollylauncher.dev` ausente).
-- **Typecheck completo não concluiu em nenhuma frente** (OOM na VM, exit 137) e o lint tinha 650 problemas na rodada da frente 4 — rodar `npm run typecheck` e `lint --fix` com a VM livre antes do `yarn build:win`.
-- **Runtime sob Xvfb:** o app abre e o catálogo carrega (Hot now com RDR2, Elden Ring, Cyberpunk 2077; hero Phantom Blade Zero). Crash do renderer ao navegar para a VPN (recuperou sozinho) e GPU morreu 2× na VM — investigar no Windows.
+- **Typecheck node + web: 0 erros** (fechamento de 2026-12-10, [`FECHAMENTO-v1.2.md`](./FECHAMENTO-v1.2.md) — antes eram 3 erros no node e 5 no web).
+- **Lint: 0 erros, 78 warnings** (era 650 problemas na rodada da frente 4; os warnings restantes são `any` e `exhaustive-deps` pré-existentes).
+- **Build final verificado:** `electron-vite build` exit 0 em 41 s, com a URL real da API embutida (`hydra-api-us-east-1.losbroxas.org` presente em `out/main/index.js`; `api.jollylauncher.dev` ausente) e título `Jolly Launcher`.
+- **Runtime sob Xvfb:** o app abre e o catálogo carrega (Hot now com RDR2, Elden Ring, Cyberpunk 2077; hero Phantom Blade Zero), com a versão **v1.2.0** na barra da janela, na sidebar e no hero — ver o print no topo deste README. O crash do renderer ao navegar para a VPN **não reproduziu** no build novo (navegado 2×, renderer vivo). A imagem do hero e as capas ficam pretas na VM por causa do proxy TLS — no Windows, com internet normal, devem carregar.
 - **Pendente no Windows:** `yarn build:win` (instalador `JollyLauncher-1.2.0-setup.exe` com o `.env` corrigido), testes de runtime (instalador, DPAPI, VPN real, login real com deep link `jollylauncher://`, download manual com magnet real).
 
 ### v1.1.0
@@ -312,7 +379,7 @@ yarn build:win   # build Windows (NSIS + portable)
 
 ---
 
-## Limites honestos — leia antes de instalar
+## ⚠️ Limites honestos — leia antes de instalar
 
 Só está listado aqui o que consta nos documentos do projeto:
 
@@ -330,7 +397,7 @@ Só está listado aqui o que consta nos documentos do projeto:
 
 ---
 
-## Roadmap
+## 🗺️ Roadmap
 
 Ver [`ROADMAP.md`](./ROADMAP.md) — o resumo:
 
@@ -340,7 +407,7 @@ Ver [`ROADMAP.md`](./ROADMAP.md) — o resumo:
 
 ---
 
-## Licença e créditos
+## 📄 Licença e créditos
 
 **Licença MIT** — ver [`LICENSE`](./LICENSE). O código original é do **Hydra Launcher (Los Broxas, 2024)**; as mudanças do Jolly estão em [`NOTICE.md`](./NOTICE.md).
 
@@ -348,7 +415,7 @@ O Jolly Launcher é um projeto independente, **sem vínculo com o Hydra Launcher
 
 ---
 
-## Documentos relacionados
+## 📚 Documentos relacionados
 
 - [`CHANGELOG.md`](./CHANGELOG.md) — histórico de versões (v1.0.0, v1.1.0, v1.2.0)
 - [`RELEASE-v1.2.0.md`](./RELEASE-v1.2.0.md) — notas de lançamento da v1.2.0
